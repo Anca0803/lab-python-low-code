@@ -1,7 +1,5 @@
 # From hacky script to "we could ship this"
 
-**Track:** Module 2 — Python low-code · **When:** Week 3, Day 1 · **Status:** Required
-
 This repository contains everything you need for this lab.
 
 ## Files
